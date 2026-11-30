@@ -1,3 +1,4 @@
+from banking_config import DEFAULT_ARGS
 from datetime import timedelta
 
 from airflow import DAG
@@ -5,7 +6,7 @@ from airflow.operators.empty import EmptyOperator
 from airflow.operators.trigger_dagrun import TriggerDagRunOperator
 from pendulum import datetime
 
-from banking_config import DEFAULT_ARGS
+
 
 
 with DAG(

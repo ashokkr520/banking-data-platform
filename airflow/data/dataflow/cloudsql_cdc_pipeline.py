@@ -47,7 +47,7 @@ LOGGER = logging.getLogger("cloudsql-cdc")
 # =====================================================
 # CONFIG
 # =====================================================
-PROJECT_ID = "dev-banking-2026-499415"
+PROJECT_ID = "dev-banking-2026-515205"
 REGION = "us-central1"
 
 BQ_DATASET = "banking_metadata"
@@ -55,12 +55,12 @@ BQ_TABLE = "cdc_config"
 
 INSTANCE_NAME = "banking-db-mysql"
 DB_NAME = "banking_db"
-DB_USER = "myuser"
-DB_PASSWORD = "Mypass@123"  # ðŸ‘‰ move to Secret Manager in prod
+DB_USER = "MYUSER"
+DB_PASSWORD = "Ashok@123"  # ðŸ‘‰ move to Secret Manager in prod
 
-GCS_RAW_BASE = "gs://banking-raw-dev-bkt/cloudsql/"
-TEMP_LOCATION = "gs://banking-temp-dev-bkt/temp/"
-STAGING_LOCATION = "gs://banking-temp-dev-bkt/staging/"
+GCS_RAW_BASE = "gs://banking-raw-dev-bkt11/cloudsql/"
+TEMP_LOCATION = "gs://banking-temp-dev-bkt11/temp/"
+STAGING_LOCATION = "gs://banking-temp-dev-bkt11/staging/"
 
 INSTANCE_CONNECTION_NAME = f"{PROJECT_ID}:{REGION}:{INSTANCE_NAME}"
 

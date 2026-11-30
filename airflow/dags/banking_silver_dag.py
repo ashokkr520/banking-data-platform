@@ -9,7 +9,7 @@ from google.cloud import storage
 # =====================================================
 # CONFIG
 # =====================================================
-PROJECT_ID = "dev-banking-2026-499415"
+PROJECT_ID = "dev-banking-2026-515205"
 BQ_LOCATION = "US"
 
 COMPOSER_BUCKET = os.environ["GCS_BUCKET"]

@@ -44,14 +44,14 @@ import traceback
 # =====================================================
 
 # GCP Project
-PROJECT_ID = "dev-banking-2026-499415"
+PROJECT_ID = "dev-banking-2026-515205"
 
 # BigQuery datasets
 BRONZE_DATASET = "banking_bronze"
 METADATA_DATASET = "banking_metadata"
 
 # Temporary GCS bucket for BigQuery connector
-BQ_TEMP_BUCKET = "banking-temp-dev-bkt"
+BQ_TEMP_BUCKET = "banking-temp-dev-bkt11"
 
 # Environment details
 ENV = "DEV"

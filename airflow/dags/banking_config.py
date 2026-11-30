@@ -10,10 +10,10 @@ def get_setting(name: str, default: str) -> str:
 
 
 ENV = get_setting("banking_env", "dev")
-PROJECT_ID = get_setting("banking_project_id", "dev-gcp-100")
-REGION = get_setting("banking_region", "us-east1")
+PROJECT_ID = get_setting("banking_project_id", "dev-banking-2026-515205")
+REGION = get_setting("banking_region", "us-central1")
 BQ_LOCATION = get_setting("banking_bq_location", "US")
-TEMP_BUCKET = get_setting("banking_temp_bucket", "banking-temp-dev")
+TEMP_BUCKET = get_setting("banking_temp_bucket", "banking-temp-dev-bkt11")
 RUNTIME_SERVICE_ACCOUNT = get_setting("banking_runtime_service_account", "")
 
 TEMP_LOCATION = f"gs://{TEMP_BUCKET}/temp/"

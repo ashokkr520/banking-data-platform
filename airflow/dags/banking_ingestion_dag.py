@@ -14,10 +14,10 @@ from pathlib import Path
 # =====================================================
 # CONFIG
 # =====================================================
-PROJECT_ID = "dev-banking-2026-499415"
+PROJECT_ID = "dev-banking-2026-515205"
 REGION = "us-central1"
-TEMP_LOCATION = "gs://banking-temp-dev-bkt/temp/"
-STAGING_LOCATION = "gs://banking-temp-dev-bkt/staging/"
+TEMP_LOCATION = "gs://banking-temp-dev-bkt11/temp/"
+STAGING_LOCATION = "gs://banking-temp-dev-bkt11/staging/"
 
 composer_bucket = os.environ.get("GCS_BUCKET")
 logging.info("COMPOSER_BUCKET = %s", composer_bucket)

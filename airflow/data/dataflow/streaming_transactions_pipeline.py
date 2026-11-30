@@ -12,28 +12,28 @@ from apache_beam.io.gcp.bigquery import WriteToBigQuery
 # CONFIGURATION
 # =====================================================
 
-PROJECT_ID = "dev-banking-2026-499415"
+PROJECT_ID = "dev-banking-2026-515205"
 REGION = "us-central1"
 
 INPUT_SUBSCRIPTION = (
-    "projects/dev-banking-2026-499415/subscriptions/"
+    "projects/dev-banking-2026-515205/subscriptions/"
     "banking-transactions-sub"
 )
 
 BQ_TABLE = (
-    "dev-banking-2026-499415:"
+    "dev-banking-2026-515205:"
     "banking_bronze.bronze_streaming_transactions"
 )
 
-BQ_TEMP = "gs://banking-temp-dev-bkt/tempp/"
+BQ_TEMP = "gs://banking-temp-dev-bkt11/tempp/"
 
 DEADLETTER_TOPIC = (
-    "projects/dev-banking-2026-499415/topics/"
+    "projects/dev-banking-2026-515205/topics/"
     "banking-transactions-deadletter"
 )
 
-TEMP_LOCATION = "gs://banking-temp-dev-bkt/tempp/"
-STAGING_LOCATION = "gs://banking-temp-dev-bkt/stagingp/"
+TEMP_LOCATION = "gs://banking-temp-dev-bkt11/tempp/"
+STAGING_LOCATION = "gs://banking-temp-dev-bkt11/stagingp/"
 
 
 # =====================================================

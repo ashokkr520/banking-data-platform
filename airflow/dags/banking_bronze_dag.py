@@ -14,11 +14,11 @@ from airflow.providers.google.cloud.operators.dataproc import (
 # =====================================================
 # CONFIG
 # =====================================================
-PROJECT_ID = "dev-banking-2026-499415"
+PROJECT_ID = "dev-banking-2026-515205"
 REGION = "us-central1"
 
 # using existing cluster
-CLUSTER_NAME = "cluster-fef3"
+CLUSTER_NAME = "cluster-ash01"
 
 # Composer bucket
 composer_bucket = os.environ["GCS_BUCKET"]

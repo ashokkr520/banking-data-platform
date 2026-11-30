@@ -13,7 +13,7 @@ from airflow.providers.google.cloud.operators.dataproc import (
 # =====================================================
 # CONFIG
 # =====================================================
-PROJECT_ID = "dev-gcp-100"
+PROJECT_ID = "dev-banking-2026-515205"
 REGION = "us-east1"
 
 # Unique cluster name (prevents collision)
