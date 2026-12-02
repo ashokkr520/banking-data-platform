@@ -60,7 +60,7 @@ steps:
 options:
   logging: CLOUD_LOGGING_ONLY
 substitutions:
-  _ENV_NAME: demo-composer
+  _ENV_NAME: airflow-composer	
   _REGION: us-central1
   _AIRFLOW_VERSION: 2.11.1
   _IMAGE_VERSION: composer-3-airflow-2.11.1-build.6
